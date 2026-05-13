@@ -1,0 +1,7 @@
+# The real app is a nested Git repo — do not track its files from this parent repo
+studio website example/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log
